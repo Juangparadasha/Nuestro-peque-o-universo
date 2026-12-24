@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#211331">
+<title>Nuestro pequeño universo 💜</title>
+<style>
+:root{--night:#160d24;--plum:#241333;--violet:#7542a5;--lav:#d9b8ff;--pink:#f0c9ee;--white:#fff8ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--white);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 18% 15%,#573477 0,transparent 34%),radial-gradient(ellipse at 85% 40%,#382454 0,transparent 38%),linear-gradient(160deg,#120b1d,#241333 55%,#130c20);min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.star{position:absolute;background:#fff;border-radius:50%;opacity:.65;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.3)}}
+main{position:relative;z-index:1;width:min(760px,92%);margin:auto;padding:35px 0 60px}
+.hero{text-align:center;padding:35px 10px 45px}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:#d9b8ff}
+h1{font-size:clamp(38px,9vw,66px);font-weight:normal;line-height:1.04;margin:17px 0 12px;color:#f8eaff;text-shadow:0 0 25px #c28cff80}
+.subtitle{font-size:18px;color:#e3c9f5;line-height:1.6}
+.moon{font-size:48px;display:block;margin:10px auto;filter:drop-shadow(0 0 18px #d9b8ff)}
+.pill{display:inline-block;border:1px solid #cba7ee80;border-radius:30px;padding:9px 16px;color:#ead8ff;font:12px Arial,sans-serif;margin-top:12px}
+section{margin:22px 0;padding:25px 22px;border:1px solid #d5b5f044;border-radius:22px;background:#ffffff0b;backdrop-filter:blur(8px);box-shadow:0 12px 35px #08041035}
+h2{font-weight:normal;text-align:center;color:#e5caff;font-size:28px;margin:0 0 16px}
+.intro{text-align:center;color:#e7d8f1;line-height:1.7;font-size:16px}
+.envelope-wrap{text-align:center;padding:10px}
+.envelope{border:0;background:transparent;color:inherit;cursor:pointer;width:min(310px,100%);padding:10px;transition:transform .25s}
+.envelope:hover{transform:translateY(-5px)}
+.env-art{height:170px;position:relative;margin:0 auto 12px;max-width:260px;filter:drop-shadow(0 12px 18px #08041088)}
+.env-back{position:absolute;inset:25px 10px 0;background:#9c70c5;border-radius:9px}
+.env-front{position:absolute;bottom:0;left:10px;right:10px;height:110px;background:#c09add;clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);border-radius:0 0 9px 9px}
+.env-flap{position:absolute;top:25px;left:10px;right:10px;height:100px;background:#d9b8ef;clip-path:polygon(0 0,100% 0,50% 100%)}
+.seal{position:absolute;top:83px;left:calc(50% - 22px);font-size:34px}
+.tap{font:13px Arial,sans-serif;color:#e8d4fa}
+.letter{display:none;margin:20px auto 0;max-width:590px;text-align:left;background:#fff9ff;color:#4a315c;border-radius:15px;padding:25px 22px;line-height:1.8;font-size:16px;box-shadow:0 12px 30px #08041066;white-space:pre-line}
+.letter.show{display:block;animation:appear .6s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.reason{background:#ffffff10;border:1px solid #d5b5f033;border-radius:12px;padding:12px;color:#f4e8ff;font-size:14px;line-height:1.45}
+button.action{display:block;margin:18px auto 0;border:1px solid #e0c3ff80;border-radius:30px;padding:12px 20px;background:linear-gradient(100deg,#7542a5,#a56ac5);color:white;font-size:14px;cursor:pointer}
+.secret{display:none;text-align:center;color:#f3d9ff;font-size:20px;line-height:1.6;padding:18px 8px}
+.secret.show{display:block;animation:appear .7s ease}
+footer{text-align:center;color:#cdb4df;font-size:13px;padding:25px 10px}
+.heart{color:#f5bce9}
+@media(max-width:480px){section{padding:22px 16px}.reasons{grid-template-columns:1fr}.letter{padding:20px 17px}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<main>
+<header class="hero">
+  <span class="moon">☾</span>
+  <div class="eyebrow">Un regalo hecho especialmente para ti</div>
+  <h1>Nuestro pequeño<br>universo</h1>
+  <div class="subtitle">Para Dasha Yamilet</div>
+  <div class="pill">17 de octubre · El comienzo de nuestra historia</div>
+</header>
+
+<section>
+  <h2>Un lugar en mi universo ✦</h2>
+  <p class="intro">Amor, preparé este pequeño rincón para ti. No es un regalo enorme ni costoso, pero está hecho con cariño y con la ilusión de recordarte lo especial que eres para mí. 💜</p>
+</section>
+
+<section>
+  <h2>Una carta para ti</h2>
+  <p class="intro">Hay algo que quiero decirte con calma. Toca el sobre para descubrirlo.</p>
+  <div class="envelope-wrap">
+    <button class="envelope" id="openLetter" aria-label="Abrir la carta">
+      <div class="env-art"><div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div><div class="seal">💜</div></div>
+      <div class="tap">Toca aquí para abrir tu carta</div>
+    </button>
+    <article class="letter" id="letter">
+Dasha Yamilet:
+
+No sé si existen las palabras suficientes para expresar todo lo que significas para mí, pero quiero intentarlo.
+
+Desde aquel 17 de octubre comenzó una historia que, aunque todavía está dando sus primeros pasos, se ha convertido en algo muy especial para mí.
+
+A veces pienso en lo curioso que es encontrar a alguien que, incluso estando lejos, puede hacerte sentir tantas cosas. No puedo tenerte cerca físicamente, no puedo abrazarte cuando quisiera ni compartir contigo cada pequeño momento, pero eso no cambia lo importante que eres para mí.
+
+Quiero que sepas que eres alguien con quien quiero seguir creando recuerdos, compartiendo sonrisas y descubriendo nuevas experiencias.
+
+Sé que la distancia no siempre es fácil, pero quiero que nunca dudes de lo mucho que te quiero. Aunque existan kilómetros entre nosotros, podemos seguir cuidando este cariño con paciencia, confianza y detalles.
+
+Gracias por estos primeros meses, por cada conversación, cada sonrisa, cada momento y por permitirme formar parte de tu vida.
+
+No sé qué nos espera más adelante, pero sí sé que quiero seguir escribiendo esta historia contigo, paso a paso, sin importar la distancia.
+
+Y si algún día me preguntas qué es lo que más deseo, mi respuesta será sencilla: que llegue el día en que podamos compartir nuestros momentos sin tener que despedirnos a través de una pantalla.
+
+Te quiero muchísimo, mi amor. Gracias por ser tú y por formar parte de mi pequeño universo. 💜
+
+Con muchísimo cariño,
+Alguien que te quiere y que eligió compartir esta historia contigo.
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>Pequeñas razones, mucho cariño 💜</h2>
+  <p class="intro">Algunas razones por las que me alegra tenerte en mi vida.</p>
+  <div class="reasons" id="reasons"></div>
+  <button class="action" id="moreReasons">Descubrir las 50 razones</button>
+</section>
+
+<section>
+  <h2>Un último mensajito ✨</h2>
+  <p class="intro">Hay una sorpresa más esperándote...</p>
+  <button class="action" id="secretButton">Abrir mi mensaje secreto</button>
+  <div class="secret" id="secret">Si pudiera pedir un deseo para nuestra historia, sería que nunca nos falten las ganas de elegirnos, escucharnos y seguir construyendo recuerdos. Gracias por estos momentos, Dasha. Eres una parte muy bonita de mi universo. <span class="heart">♥</span></div>
+</section>
+
+<footer>Hecho con cariño, para Dasha Yamilet · <span class="heart">💜</span></footer>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';const z=1+Math.random()*2.5;s.style.width=z+'px';s.style.height=z+'px';s.style.animationDelay=(Math.random()*4)+'s';stars.appendChild(s)}
+document.getElementById('openLetter').addEventListener('click',()=>{document.getElementById('letter').classList.toggle('show');document.querySelector('#openLetter .tap').textContent=document.getElementById('letter').classList.contains('show')?'Tu carta está abierta 💜':'Toca aquí para abrir tu carta'});
+const list=[
+'Porque me alegra recibir un mensaje tuyo.','Por tu forma de ser.','Porque haces especiales los días normales.','Por cada conversación que compartimos.','Porque me gusta conocerte cada día más.','Por las sonrisas que me sacas.','Porque puedo ser yo mismo contigo.','Por tu manera de ver las cosas.','Porque eres importante para mí.','Por los recuerdos que estamos creando.',
+'Por la confianza que vamos construyendo.','Porque me gusta escucharte.','Por cada detalle, por pequeño que sea.','Porque haces que la distancia se sienta un poquito menos grande.','Por tu compañía, incluso desde lejos.','Porque me inspiras ternura.','Por las cosas que tenemos por descubrir.','Porque disfruto nuestras llamadas y mensajes.','Por tu paciencia.','Porque nuestra historia es única.',
+'Por las veces que me haces reír.','Porque me gusta saber cómo estuvo tu día.','Por tus ocurrencias.','Porque puedo compartir mis pensamientos contigo.','Por cada momento bonito.','Porque eres una persona especial.','Por la ilusión de nuestros próximos recuerdos.','Por cómo haces que una conversación sencilla importe.','Porque me gusta apoyarte.','Porque quiero verte cumplir tus sueños.',
+'Por cada buenos días.','Por cada buenas noches.','Porque me gusta aprender cosas de ti.','Por tu esencia.','Porque contigo hay mucho por contar.','Por los pequeños momentos que se vuelven recuerdos.','Porque me haces valorar los detalles.','Por la alegría de saber de ti.','Porque quiero seguir conociendo tu mundo.','Por todo lo que compartimos.',
+'Porque me gusta celebrar nuestros pequeños logros.','Por la historia que comenzó el 17 de octubre.','Porque cada día trae algo nuevo para descubrir.','Por tu forma de hacerte presente.','Porque mereces cariño y respeto.','Porque quiero cuidar lo que estamos construyendo.','Por la ilusión de algún día compartir más momentos en persona.','Porque me gusta esta aventura contigo.','Porque eres Dasha.','Y porque, sencillamente, te quiero mucho.'
+];
+let shown=0;const box=document.getElementById('reasons');function reveal(){const end=Math.min(shown+10,list.length);for(;shown<end;shown++){const d=document.createElement('div');d.className='reason';d.textContent=(shown+1)+'. '+list[shown];box.appendChild(d)}if(shown===list.length){document.getElementById('moreReasons').textContent='Ya descubriste las 50 razones 💜';document.getElementById('moreReasons').disabled=true}}
+reveal();document.getElementById('moreReasons').addEventListener('click',reveal);
+document.getElementById('secretButton').addEventListener('click',()=>{document.getElementById('secret').classList.add('show');document.getElementById('secretButton').textContent='Un mensaje para guardar 💜'});
+</script>
+</body>
+</html>
